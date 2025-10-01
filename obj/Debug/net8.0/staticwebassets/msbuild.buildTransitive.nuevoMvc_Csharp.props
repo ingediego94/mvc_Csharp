@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/nuevoMvc_Csharp.props" />
+</Project>
